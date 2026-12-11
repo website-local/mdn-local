@@ -24,7 +24,7 @@
     "@types/tough-cookie": "^4.0.5",
     "@types/urijs": "^1.19.26",
     "@typescript-eslint/eslint-plugin": "^8.74.0",
-    "@typescript-eslint/parser": "^8.74.0",
+    "@typescript-eslint/parser": "^8.75.0",
     "eslint": "^10.16.0",
     "globals": "^17.15.0",
     "jest": "^30.5.2",
